@@ -1,0 +1,25 @@
+{
+  "name": "bank-statement-converter-mcp",
+  "version": "1.0.0",
+  "description": "One MCP tool to upload a digital PDF bank statement and receive an Excel download link.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://bankstatementconverter.work/mcp",
+  "repository": { "type": "git", "url": "https://github.com/hunson1990/bank-statement-converter-mcp.git" },
+  "keywords": ["mcp", "mcp-server", "bank-statement", "pdf-to-excel", "accounting"],
+  "bin": {
+    "bank-statement-mcp": "./index.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "LICENSE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "^4.3.6"
+  }
+}
